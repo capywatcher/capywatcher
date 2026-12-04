@@ -13,7 +13,7 @@
 
   <p>Windows 11, o Windows 10 versione 1803 o successiva, a 64 bit (x64). Gratis per 7 giorni, senza carta e senza email.</p>
 
-  <p>Ultima versione: <strong>1.1.9</strong>, uscita il 22 novembre 2026.</p>
+  <p>Ultima versione: <strong>1.2.0</strong>, uscita il 4 dicembre 2026.</p>
 
   <p>
     <a href="https://x.com/CapyWatcherApp"><img src="https://img.shields.io/badge/X-CapyWatcherApp-000000?style=flat-square&logo=x&logoColor=white" alt="Segui @CapyWatcherApp su X"></a>
@@ -42,7 +42,7 @@ Fai clic destro su un file in Esplora file (in Windows 11, sotto Mostra altre op
 
 ### Il sottomenu di Esplora file
 
-Fai clic destro su un file, una cartella o un’unità, anche pendrive e unità di rete, per il sottomenu di CapyWatcher: mostrarlo in Cronologia, monitorarlo o smettere di farlo, bloccare o sbloccare una cartella e attivare o disattivare i suoi avvisi di eliminazione.
+Fai clic destro su un file, una cartella o un’unità, anche pendrive e unità di rete, per il sottomenu di CapyWatcher: mostrarlo in Cronologia, monitorarlo o smettere di farlo, bloccare o sbloccare una cartella e attivare o disattivare i suoi avvisi di eliminazione o di modifica.
 
 ### Cosa sta usando questo file
 
@@ -50,7 +50,7 @@ Fai clic destro su un file o una cartella per vedere ogni programma che lo usa, 
 
 ### La cronologia per programma
 
-Parti da un programma e vedi ogni file che ha creato. Cerca tra percorsi, programmi e utenti, e filtra per programma, processo padre, utente e intervallo di tempo, con un conteggio accanto a ciascuno. Nascondi un processo che crea file tutto il giorno (con Annulla) e salva le righe filtrate in un file CSV. I file rimossi appaiono in testo attenuato, e Nascondi file rimossi li nasconde. Seleziona più righe per copiarne i percorsi.
+Parti da un programma e vedi ogni file che ha creato. Cerca tra percorsi, programmi e utenti, e filtra per programma, processo padre, utente e intervallo di tempo, con un conteggio accanto a ciascuno. Nascondi un processo che crea file tutto il giorno (con Annulla) e salva le righe filtrate in un file CSV. I file rimossi appaiono in testo attenuato, e Nascondi file rimossi li nasconde. Seleziona più righe per copiarne i percorsi. Per un file che un programma ha modificato, la colonna Modificato da mostra l’ultimo programma che l’ha modificato, il suo utente e l’ora.
 
 ![Cronologia filtrata per un programma: ogni nuovo file che ha creato nelle cartelle monitorate, con ricerca ed esportazione CSV.](images/it/history.png)
 
@@ -66,9 +66,9 @@ Seleziona più file, fai clic destro, e vedi il programma di ciascuno. Un downlo
 
 Scegli le cartelle da monitorare, su qualsiasi unità del tuo computer, un pendrive, o un’unità di rete o una condivisione che aggiungi. Un’unità non collegata conserva la sua impostazione finché non torna. Cartelle monitorate mostra anche quanti file sono stati creati ed eliminati in ognuna: oggi, in 7 o 30 giorni, o da quando è iniziato il monitoraggio.
 
-### Blocchi e avvisi di eliminazione
+### Blocchi, avvisi di eliminazione e di modifica
 
-Ogni cartella monitorata ha il suo lucchetto e la sua campanella, e puoi usare uno dei due o entrambi. Blocca una cartella monitorata, e niente potrà eliminare, spostare o rinominare i suoi file finché non la sblocchi. Un programma eseguito come amministratore può togliere il blocco, e CapyWatcher lo rimette entro 2 secondi e te lo dice. Attiva la campanella di una cartella monitorata, e una notifica di Windows dice quale programma ha eliminato file e quanti, con un pulsante per arrestarlo.
+Ogni cartella monitorata ha il suo lucchetto e la sua campanella, e puoi usare uno dei due o entrambi. Blocca una cartella monitorata, e niente potrà eliminare, spostare o rinominare i suoi file finché non la sblocchi. Un programma eseguito come amministratore può togliere il blocco, e CapyWatcher lo rimette entro 2 secondi e te lo dice. Attiva gli avvisi di eliminazione dalla campanella di una cartella monitorata, e una notifica di Windows indica il programma, i primi file eliminati e quanti altri, con pulsanti per bloccare la cartella o arrestare il programma. Attiva gli avvisi di modifica dalla stessa campanella, e una notifica indica il programma e i file che ha modificato. Puoi silenziare un programma di cui ti fidi in quella cartella, o arrestarlo.
 
 ### Una cronologia sotto controllo
 
@@ -99,7 +99,7 @@ La cronologia resta sul tuo computer, e il servizio che controlla le cartelle no
 ## I limiti, in tutta onestà
 
 - Registra i nuovi file dal momento in cui lo installi, quindi non può dirti nulla dei file precedenti.
-- La Cronologia registra i file creati o rinominati nelle cartelle monitorate. Mostra quando un file registrato viene rimosso, ma non quale programma l’ha rimosso, e non registra le modifiche.
+- La Cronologia registra i file creati o rinominati nelle cartelle monitorate. Mostra quando un file registrato viene rimosso, ma non quale programma l’ha rimosso. Per un file modificato mostra l’ultimo programma che l’ha modificato, ma non cosa è cambiato all’interno.
 - Su un’unità di rete o una condivisione, registra solo ciò che fanno i programmi del tuo computer.
 - Registra quale programma ha creato un file. Una cartella bloccata rifiuta eliminazioni, spostamenti e cambi di nome, non i nuovi file.
 

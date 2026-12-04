@@ -13,7 +13,7 @@
 
   <p>Windows 11, o Windows 10 versión 1803 o posterior, de 64 bits (x64). Gratis durante 7 días, sin tarjeta y sin correo.</p>
 
-  <p>Última versión: <strong>1.1.9</strong>, del 22 de noviembre de 2026.</p>
+  <p>Última versión: <strong>1.2.0</strong>, del 4 de diciembre de 2026.</p>
 
   <p>
     <a href="https://x.com/CapyWatcherApp"><img src="https://img.shields.io/badge/X-CapyWatcherApp-000000?style=flat-square&logo=x&logoColor=white" alt="Seguir a @CapyWatcherApp en X"></a>
@@ -42,7 +42,7 @@ Haz clic derecho en un archivo en el Explorador de archivos (en Windows 11, en M
 
 ### El submenú del Explorador
 
-Haz clic derecho en un archivo, una carpeta o una unidad, también pendrives y unidades de red, para abrir el submenú de CapyWatcher: mostrarlo en Historial, supervisarlo o dejar de hacerlo, bloquear o desbloquear una carpeta, y activar o desactivar sus avisos de borrado.
+Haz clic derecho en un archivo, una carpeta o una unidad, también pendrives y unidades de red, para abrir el submenú de CapyWatcher: mostrarlo en Historial, supervisarlo o dejar de hacerlo, bloquear o desbloquear una carpeta, y activar o desactivar sus avisos de borrado o de modificación.
 
 ### Qué está usando este archivo
 
@@ -50,7 +50,7 @@ Haz clic derecho en un archivo o una carpeta para ver cada programa que lo usa, 
 
 ### El historial por programa
 
-Empieza por un programa y mira cada archivo que creó. Busca en rutas, programas y usuarios, y filtra por programa, proceso principal, usuario e intervalo de tiempo, con un recuento junto a cada uno. Oculta un proceso que crea archivos todo el día (con Deshacer) y guarda las filas filtradas en un archivo CSV. Los archivos eliminados se ven atenuados, y Ocultar eliminados los oculta. Selecciona varias filas para copiar sus rutas.
+Empieza por un programa y mira cada archivo que creó. Busca en rutas, programas y usuarios, y filtra por programa, proceso principal, usuario e intervalo de tiempo, con un recuento junto a cada uno. Oculta un proceso que crea archivos todo el día (con Deshacer) y guarda las filas filtradas en un archivo CSV. Los archivos eliminados se ven atenuados, y Ocultar eliminados los oculta. Selecciona varias filas para copiar sus rutas. De un archivo que un programa modificó, la columna Modificado por muestra el último programa que lo modificó, su usuario y la hora.
 
 ![Historial filtrado por un programa: cada archivo nuevo que creó en tus carpetas supervisadas, con búsqueda y exportación a CSV.](images/es/history.png)
 
@@ -66,9 +66,9 @@ Selecciona varios archivos, haz clic derecho y mira el programa de cada uno. Una
 
 Elige las carpetas que quieres supervisar, en cualquier unidad de tu equipo, un pendrive, o una unidad de red o carpeta compartida que añadas. Una unidad que no está conectada conserva su configuración hasta que vuelve. Carpetas supervisadas también muestra cuántos archivos se crearon y se borraron en cada una: hoy, en 7 o 30 días, o desde que empezó la supervisión.
 
-### Bloqueos y avisos de borrado
+### Bloqueos, avisos de borrado y avisos de modificación
 
-Cada carpeta supervisada tiene su propio candado y su propia campana, y puedes usar uno de los dos o ambos. Bloquea una carpeta supervisada, y nada podrá borrar, mover ni cambiar el nombre de sus archivos hasta que la desbloquees. Un programa que se ejecute como administrador puede quitar el bloqueo, y CapyWatcher lo vuelve a poner en menos de 2 segundos y te avisa. Activa la campana de una carpeta supervisada, y una notificación de Windows te dirá qué programa borró archivos y cuántos, con un botón para detenerlo.
+Cada carpeta supervisada tiene su propio candado y su propia campana, y puedes usar uno de los dos o ambos. Bloquea una carpeta supervisada, y nada podrá borrar, mover ni cambiar el nombre de sus archivos hasta que la desbloquees. Un programa que se ejecute como administrador puede quitar el bloqueo, y CapyWatcher lo vuelve a poner en menos de 2 segundos y te avisa. Activa los avisos de borrado desde la campana de una carpeta supervisada, y una notificación de Windows te dirá qué programa borró archivos, los primeros que borró y cuántos más, con botones para bloquear la carpeta o detener el programa. Activa los avisos de modificación desde la misma campana, y una notificación te dirá qué programa modificó qué archivos. Puedes silenciar un programa de confianza en esa carpeta o detenerlo.
 
 ### Un historial bajo tu control
 
@@ -99,7 +99,7 @@ El historial se queda en tu equipo, y el servicio que supervisa tus carpetas no 
 ## Los límites, con sinceridad
 
 - Registra los archivos nuevos desde que lo instalas, así que no puede decirte nada de los anteriores.
-- El Historial registra los archivos creados o renombrados en las carpetas supervisadas. Muestra cuándo se elimina un archivo registrado, pero no qué programa lo eliminó, y no registra las modificaciones.
+- El Historial registra los archivos creados o renombrados en las carpetas supervisadas. Muestra cuándo se elimina un archivo registrado, pero no qué programa lo eliminó. De un archivo modificado muestra el último programa que lo modificó, pero no qué cambió dentro.
 - En una unidad de red o una carpeta compartida, solo registra lo que hacen los programas de tu equipo.
 - Registra qué programa creó un archivo. Una carpeta bloqueada no deja borrar, mover ni cambiar de nombre sus archivos, pero sí crear archivos nuevos.
 

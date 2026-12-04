@@ -13,7 +13,7 @@
 
   <p>Windows 11 albo Windows 10 w wersji 1803 lub nowszej, 64-bitowy (x64). 7 dni za darmo, bez karty i bez e-maila.</p>
 
-  <p>Najnowsza wersja: <strong>1.1.9</strong> z&nbsp;22 listopada 2026.</p>
+  <p>Najnowsza wersja: <strong>1.2.0</strong> z&nbsp;4 grudnia 2026.</p>
 
   <p>
     <a href="https://x.com/CapyWatcherApp"><img src="https://img.shields.io/badge/X-CapyWatcherApp-000000?style=flat-square&logo=x&logoColor=white" alt="Obserwuj @CapyWatcherApp na X"></a>
@@ -42,7 +42,7 @@ Kliknij plik prawym przyciskiem w Eksploratorze plików (w Windows 11 w Poka�
 
 ### Podmenu w Eksploratorze
 
-Kliknij prawym przyciskiem plik, folder albo dysk, także pendrive i dysk sieciowy, żeby otworzyć podmenu CapyWatcher: pokazać go w widoku Historia, zacząć albo przestać go śledzić, zablokować albo odblokować folder oraz włączyć albo wyłączyć jego alerty o usuwaniu.
+Kliknij prawym przyciskiem plik, folder albo dysk, także pendrive i dysk sieciowy, żeby otworzyć podmenu CapyWatcher: pokazać go w widoku Historia, zacząć albo przestać go śledzić, zablokować albo odblokować folder oraz włączyć albo wyłączyć jego alerty o usuwaniu albo o zmianach.
 
 ### Co używa tego pliku
 
@@ -50,7 +50,7 @@ Kliknij prawym przyciskiem plik albo folder, żeby zobaczyć każdy program, kt�
 
 ### Historia według programu
 
-Zacznij od programu i zobacz każdy plik, który utworzył. Szukaj w ścieżkach, programach i użytkownikach oraz filtruj według programu, procesu nadrzędnego, użytkownika i przedziału czasu, z liczbą przy każdym. Ukryj proces, który tworzy pliki przez cały dzień (z Cofnij), i zapisz przefiltrowane wiersze w pliku CSV. Usunięte pliki są wyświetlane wygaszonym tekstem, a Ukryj usunięte je ukrywa. Zaznacz kilka wierszy, aby skopiować ich ścieżki.
+Zacznij od programu i zobacz każdy plik, który utworzył. Szukaj w ścieżkach, programach i użytkownikach oraz filtruj według programu, procesu nadrzędnego, użytkownika i przedziału czasu, z liczbą przy każdym. Ukryj proces, który tworzy pliki przez cały dzień (z Cofnij), i zapisz przefiltrowane wiersze w pliku CSV. Usunięte pliki są wyświetlane wygaszonym tekstem, a Ukryj usunięte je ukrywa. Zaznacz kilka wierszy, aby skopiować ich ścieżki. Przy pliku, który program zmienił, kolumna Zmienił pokazuje program, który ostatnio go zmienił, użytkownika i czas.
 
 ![Historia przefiltrowana według programu: każdy nowy plik, który utworzył w śledzonych folderach, z wyszukiwaniem i eksportem CSV.](images/pl/history.png)
 
@@ -66,9 +66,9 @@ Zaznacz kilka plików, kliknij prawym przyciskiem i zobacz program każdego z 
 
 Wybierz foldery do obserwowania, na dowolnym dysku w Twoim komputerze, na pendrivie albo na dodanym przez Ciebie dysku sieciowym lub udziale. Odłączony dysk zachowuje swoje ustawienia do czasu, aż znów go podłączysz. Śledzone foldery pokazują też, ile plików utworzono i usunięto w każdym z nich: dziś, w ciągu 7 albo 30 dni albo od początku śledzenia.
 
-### Blokady i alerty o usuwaniu
+### Blokady, alerty o usuwaniu i o zmianach
 
-Każdy śledzony folder ma własną kłódkę i własny dzwonek. Możesz użyć jednego, drugiego albo obu naraz. Zablokuj śledzony folder, a nic nie będzie mogło usuwać, przenosić ani zmieniać nazw jego plików, dopóki go nie odblokujesz. Program uruchomiony jako administrator może zdjąć blokadę, a CapyWatcher w ciągu 2 sekund zakłada ją z powrotem i informuje Cię o tym. Włącz dzwonek śledzonego folderu, a powiadomienie Windows powie, który program usunął pliki i ile, z przyciskiem, by go zatrzymać.
+Każdy śledzony folder ma własną kłódkę i własny dzwonek. Możesz użyć jednego, drugiego albo obu naraz. Zablokuj śledzony folder, a nic nie będzie mogło usuwać, przenosić ani zmieniać nazw jego plików, dopóki go nie odblokujesz. Program uruchomiony jako administrator może zdjąć blokadę, a CapyWatcher w ciągu 2 sekund zakłada ją z powrotem i informuje Cię o tym. Włącz alerty o usuwaniu dzwonkiem śledzonego folderu, a powiadomienie Windows poda nazwę programu, pierwsze usunięte pliki i ile jeszcze, z przyciskami, żeby zablokować folder albo zatrzymać program. Włącz alerty o zmianach tym samym dzwonkiem, a powiadomienie poda nazwę programu i pliki, które zmienił. Program, któremu ufasz, możesz wyciszyć w tym folderze albo go zatrzymać.
 
 ### Historia pod Twoją kontrolą
 
@@ -99,7 +99,7 @@ Historia zostaje na Twoim komputerze, a usługa, która obserwuje foldery, nie 
 ## Uczciwe ograniczenia
 
 - Zapisuje nowe pliki od chwili instalacji, więc nic nie powie o starszych.
-- Historia zapisuje pliki utworzone lub przemianowane w śledzonych folderach. Pokazuje, gdy zapisany plik zostanie usunięty, ale nie podaje, który program go usunął, i nie zapisuje zmian treści.
+- Historia zapisuje pliki utworzone lub przemianowane w śledzonych folderach. Pokazuje, gdy zapisany plik zostanie usunięty, ale nie podaje, który program go usunął. Przy zmienionym pliku pokazuje program, który ostatnio go zmienił, ale nie to, co się w nim zmieniło.
 - Na dysku sieciowym albo w udziale zapisuje tylko to, co robią programy z Twojego komputera.
 - Zapisuje, który program utworzył plik. Zablokowany folder nie pozwala usuwać, przenosić ani zmieniać nazw plików, ale nowe pliki mogą w nim powstawać.
 

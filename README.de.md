@@ -13,7 +13,7 @@
 
   <p>Windows 11 oder Windows 10 Version 1803 oder neuer, 64-Bit (x64). 7 Tage kostenlos, ohne Karte und ohne E-Mail.</p>
 
-  <p>Aktuelle Version: <strong>1.1.9</strong> vom 22. November 2026.</p>
+  <p>Aktuelle Version: <strong>1.2.0</strong> vom 4. Dezember 2026.</p>
 
   <p>
     <a href="https://x.com/CapyWatcherApp"><img src="https://img.shields.io/badge/X-CapyWatcherApp-000000?style=flat-square&logo=x&logoColor=white" alt="@CapyWatcherApp auf X folgen"></a>
@@ -42,7 +42,7 @@ Klicken Sie im Datei-Explorer mit der rechten Maustaste auf eine Datei (unter Wi
 
 ### Das Untermenü im Explorer
 
-Ein Rechtsklick auf eine Datei, einen Ordner oder ein Laufwerk, auch USB-Sticks und Netzlaufwerke, öffnet das Untermenü von CapyWatcher: im Verlauf zeigen, überwachen oder nicht mehr überwachen, einen Ordner sperren oder entsperren und seine Löschwarnungen ein- oder ausschalten.
+Ein Rechtsklick auf eine Datei, einen Ordner oder ein Laufwerk, auch USB-Sticks und Netzlaufwerke, öffnet das Untermenü von CapyWatcher: im Verlauf zeigen, überwachen oder nicht mehr überwachen, einen Ordner sperren oder entsperren und seine Lösch- oder Änderungswarnungen ein- oder ausschalten.
 
 ### Was verwendet diese Datei
 
@@ -50,7 +50,7 @@ Ein Rechtsklick auf eine Datei oder einen Ordner zeigt jedes Programm, das sie v
 
 ### Verlauf nach Programm
 
-Beginnen Sie bei einem Programm und sehen Sie jede Datei, die es erstellt hat. Durchsuchen Sie Dateipfade, Programme und Benutzer, und filtern Sie nach Programm, übergeordnetem Prozess, Benutzer und Zeitraum, jeweils mit Anzahl. Blenden Sie einen Prozess aus, der den ganzen Tag Dateien erstellt (mit Rückgängig), und speichern Sie die gefilterten Zeilen als CSV-Datei. Entfernte Dateien erscheinen in blasser Schrift, und Entfernte ausblenden blendet sie aus. Markieren Sie mehrere Zeilen, um ihre Pfade zu kopieren.
+Beginnen Sie bei einem Programm und sehen Sie jede Datei, die es erstellt hat. Durchsuchen Sie Dateipfade, Programme und Benutzer, und filtern Sie nach Programm, übergeordnetem Prozess, Benutzer und Zeitraum, jeweils mit Anzahl. Blenden Sie einen Prozess aus, der den ganzen Tag Dateien erstellt (mit Rückgängig), und speichern Sie die gefilterten Zeilen als CSV-Datei. Entfernte Dateien erscheinen in blasser Schrift, und Entfernte ausblenden blendet sie aus. Markieren Sie mehrere Zeilen, um ihre Pfade zu kopieren. Bei einer Datei, die ein Programm geändert hat, zeigt die Spalte Geändert von das Programm, das sie zuletzt geändert hat, mit Benutzer und Uhrzeit.
 
 ![Verlauf, gefiltert auf ein Programm: jede neue Datei, die es in Ihren überwachten Ordnern erstellt hat, mit Suche und CSV-Export.](images/de/history.png)
 
@@ -66,9 +66,9 @@ Markieren Sie mehrere Dateien, klicken Sie mit der rechten Maustaste und sehen S
 
 Wählen Sie die Ordner aus, die überwacht werden, auf jedem Laufwerk in Ihrem Computer, einem USB-Stick oder einem Netzlaufwerk oder einer Freigabe, die Sie hinzufügen. Ein nicht verbundenes Laufwerk behält seine Einstellung, bis es wieder da ist. Überwachte Ordner zeigt auch, wie viele Dateien in jedem Ordner erstellt und gelöscht wurden: heute, in 7 oder 30 Tagen oder seit Beginn der Überwachung.
 
-### Sperren und Löschwarnungen
+### Sperren, Lösch- und Änderungswarnungen
 
-Jeder überwachte Ordner hat ein eigenes Schloss und eine eigene Glocke, und Sie können eines davon oder beides nutzen. Sperren Sie einen überwachten Ordner, dann kann nichts seine Dateien löschen, verschieben oder umbenennen, bis Sie ihn entsperren. Ein Programm mit Administratorrechten kann die Sperre aufheben, und CapyWatcher setzt sie innerhalb von 2 Sekunden wieder und sagt es Ihnen. Schalten Sie die Glocke eines überwachten Ordners ein, dann sagt eine Windows-Benachrichtigung, welches Programm Dateien gelöscht hat und wie viele, mit einer Schaltfläche, um es zu beenden.
+Jeder überwachte Ordner hat ein eigenes Schloss und eine eigene Glocke, und Sie können eines davon oder beides nutzen. Sperren Sie einen überwachten Ordner, dann kann nichts seine Dateien löschen, verschieben oder umbenennen, bis Sie ihn entsperren. Ein Programm mit Administratorrechten kann die Sperre aufheben, und CapyWatcher setzt sie innerhalb von 2 Sekunden wieder und sagt es Ihnen. Schalten Sie über die Glocke eines überwachten Ordners Löschwarnungen ein, dann nennt eine Windows-Benachrichtigung das Programm, die ersten gelöschten Dateien und wie viele weitere, mit Schaltflächen, um den Ordner zu sperren oder das Programm zu beenden. Schalten Sie über dieselbe Glocke Änderungswarnungen ein, dann nennt eine Benachrichtigung das Programm und die Dateien, die es geändert hat. Ein Programm, dem Sie vertrauen, schalten Sie für diesen Ordner stumm, oder Sie beenden es.
 
 ### Ein Verlauf unter Ihrer Kontrolle
 
@@ -99,7 +99,7 @@ Der Verlauf bleibt auf Ihrem Computer, und der Dienst, der Ihre Ordner überwach
 ## Ehrliche Grenzen
 
 - CapyWatcher zeichnet neue Dateien ab der Installation auf und kann deshalb nichts über ältere sagen.
-- Der Verlauf zeichnet Dateien auf, die in überwachten Ordnern erstellt oder umbenannt werden. Er zeigt, wenn eine aufgezeichnete Datei entfernt wird, aber nicht, welches Programm sie entfernt hat, und Änderungen zeichnet er nicht auf.
+- Der Verlauf zeichnet Dateien auf, die in überwachten Ordnern erstellt oder umbenannt werden. Er zeigt, wenn eine aufgezeichnete Datei entfernt wird, aber nicht, welches Programm sie entfernt hat. Bei einer geänderten Datei zeigt er das Programm, das sie zuletzt geändert hat, aber nicht, was sich darin geändert hat.
 - Auf einem Netzlaufwerk oder einer Freigabe zeichnet es nur auf, was Programme auf Ihrem Computer tun.
 - Es zeichnet auf, welches Programm eine Datei erstellt hat. Ein gesperrter Ordner verweigert Löschen, Verschieben und Umbenennen, aber keine neuen Dateien.
 

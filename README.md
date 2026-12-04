@@ -13,7 +13,7 @@
 
   <p>Windows 11, or Windows 10 version 1803 or later, 64-bit (x64). Free for 7 days, with no card and no email.</p>
 
-  <p>Latest version: <strong>1.1.9</strong>, released November 22, 2026.</p>
+  <p>Latest version: <strong>1.2.0</strong>, released December 4, 2026.</p>
 
   <p>
     <a href="https://x.com/CapyWatcherApp"><img src="https://img.shields.io/badge/X-CapyWatcherApp-000000?style=flat-square&logo=x&logoColor=white" alt="Follow @CapyWatcherApp on X"></a>
@@ -42,7 +42,7 @@ Right-click a file in File Explorer (on Windows 11, under Show more options) and
 
 ### The Explorer submenu
 
-Right-click a file, folder or drive, USB and network drives too, for the CapyWatcher submenu: show it in History, track or stop tracking it, lock or unlock a folder and turn its delete alerts on or off.
+Right-click a file, folder or drive, USB and network drives too, for the CapyWatcher submenu: show it in History, track or stop tracking it, lock or unlock a folder and turn its delete alerts or edit alerts on or off.
 
 ### What’s using this file
 
@@ -50,7 +50,7 @@ Right-click a file or folder to see each program using it, with its icon, name a
 
 ### History by program
 
-Start from a program and see every file it created. Search file paths, programs and users, and filter by program, parent process, user and time range, with a count next to each one. Hide a process that creates files all day, with Undo, and save the filtered rows as a CSV file. Files that were removed show in muted text, and Hide removed hides them. Select several rows to copy their paths.
+Start from a program and see every file it created. Search file paths, programs and users, and filter by program, parent process, user and time range, with a count next to each one. Hide a process that creates files all day, with Undo, and save the filtered rows as a CSV file. Files that were removed show in muted text, and Hide removed hides them. Select several rows to copy their paths. For a file a program changed, the Changed by column shows the last program that changed it, its user and the time.
 
 ![History filtered by one program: every new file it created in your tracked folders, with search and CSV export.](images/en/history.png)
 
@@ -66,9 +66,9 @@ Select several files, right-click, and see each one's program. A download rename
 
 Choose the folders to track, on any drive in your computer, a USB drive or pendrive, or a network drive or share you add. A drive that isn't connected keeps its setting until it's back. Tracked folders also shows how many files were created and deleted in each one: today, over 7 or 30 days, or since tracking began.
 
-### Locks and delete alerts
+### Locks, delete alerts and edit alerts
 
-Each tracked folder has its own lock and its own bell, and you can use either one or both. Lock a tracked folder, and nothing can delete, move or rename its files until you unlock it. A program running as administrator can remove the lock, and CapyWatcher puts it back within 2 seconds and tells you. Turn on a tracked folder’s bell, and a Windows notification says which program deleted files and how many, with a button to stop it.
+Each tracked folder has its own lock and its own bell, and you can use either one or both. Lock a tracked folder, and nothing can delete, move or rename its files until you unlock it. A program running as administrator can remove the lock, and CapyWatcher puts it back within 2 seconds and tells you. Turn on delete alerts from a tracked folder’s bell, and a Windows notification names the program, the first files it deleted and how many more, with buttons to lock the folder or stop the program. Turn on edit alerts from the same bell, and a notification names the program and the files it changed. Mute a program you trust in that folder, or stop it.
 
 ### A history you control
 
@@ -99,7 +99,7 @@ The history stays on your computer, and the service that watches your folders ha
 ## The honest limits
 
 - It records new files from the moment you install it, so it can't tell you about older ones.
-- History records files created or renamed in the folders you track. It shows when a recorded file is removed, but not which program removed it, and it doesn’t record edits.
+- History records files created or renamed in the folders you track. It shows when a recorded file is removed, but not which program removed it. For a changed file, it shows the last program that changed it, not what changed inside.
 - On a network drive or share, it records only what programs on your computer do.
 - It records which program created a file. A locked folder refuses deletes, moves and renames, not new files.
 
