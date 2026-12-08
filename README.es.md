@@ -9,7 +9,13 @@
 
   <p><strong>Haz clic derecho en un archivo nuevo de Windows y mira qué programa lo creó, y qué agente de IA inició ese programa.</strong></p>
 
-  <p><a href="https://capywatcher.com/es/">Sitio web oficial de CapyWatcher</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/download">Descargar la prueba gratuita</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/pricing">Ver precios</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/release-notes">Leer las notas de la versión</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/docs">Leer la guía de uso</a></p>
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/es-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/es-dark.svg">
+    <img src="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/es-dark.svg" height="48" alt="Descargar desde Microsoft Store">
+  </picture></a></p>
+
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm">Instalar desde Microsoft Store</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/">Sitio web oficial de CapyWatcher</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/download">Descargar la prueba gratuita</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/pricing">Ver precios</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/release-notes">Leer las notas de la versión</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/es/docs">Leer la guía de uso</a></p>
 
   <p>Windows 11, o Windows 10 versión 1803 o posterior, de 64 bits (x64). Gratis durante 7 días, sin tarjeta y sin correo.</p>
 

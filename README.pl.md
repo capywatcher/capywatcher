@@ -9,7 +9,13 @@
 
   <p><strong>Kliknij nowy plik w Windows prawym przyciskiem i zobacz, który program go utworzył i jaki agent AI ten program uruchomił.</strong></p>
 
-  <p><a href="https://capywatcher.com/pl/">Oficjalna strona CapyWatcher</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/download">Pobierz wersję próbną</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/pricing">Zobacz cennik</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/release-notes">Przeczytaj informacje o wersji</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/docs">Przeczytaj instrukcję obsługi</a></p>
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/pl-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/pl-dark.svg">
+    <img src="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/pl-dark.svg" height="48" alt="Pobierz ze sklepu Microsoft Store">
+  </picture></a></p>
+
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm">Zainstaluj ze sklepu Microsoft Store</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/">Oficjalna strona CapyWatcher</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/download">Pobierz wersję próbną</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/pricing">Zobacz cennik</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/release-notes">Przeczytaj informacje o wersji</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/pl/docs">Przeczytaj instrukcję obsługi</a></p>
 
   <p>Windows 11 albo Windows 10 w wersji 1803 lub nowszej, 64-bitowy (x64). 7 dni za darmo, bez karty i bez e-maila.</p>
 

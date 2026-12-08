@@ -9,7 +9,13 @@
 
   <p><strong>Windows で新しいファイルを右クリックすると、作成したプログラムと、そのプログラムを起動した AI エージェントがわかります。</strong></p>
 
-  <p><a href="https://capywatcher.com/ja/">CapyWatcher 公式サイト</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/download">無料試用版をダウンロード</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/pricing">価格を見る</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/release-notes">リリース ノートを読む</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/docs">使い方ガイドを読む</a></p>
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/ja-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/ja-dark.svg">
+    <img src="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/ja-dark.svg" height="48" alt="Microsoft Store からダウンロード">
+  </picture></a></p>
+
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm">Microsoft Store から入手</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/">CapyWatcher 公式サイト</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/download">無料試用版をダウンロード</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/pricing">価格を見る</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/release-notes">リリース ノートを読む</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/ja/docs">使い方ガイドを読む</a></p>
 
   <p>Windows 11、または Windows 10 バージョン 1803 以降の 64 ビット版 (x64)。7 日間無料で、カードもメール アドレスも不要です。</p>
 
